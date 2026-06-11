@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Travel Share</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Travel Share</h1>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#stories">Stories</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section id="home" class="hero">
+    <h2>Explore The World</h2>
+    <p>Share your travel experiences and inspire others.</p>
+</section>
+
+<section id="stories">
+    <h2>Share Your Story</h2>
+
+    <input type="text" id="username" placeholder="Your Name">
+    <textarea id="story" placeholder="Write your travel experience"></textarea>
+    <button onclick="addStory()">Post Story</button>
+
+    <div id="storyList"></div>
+</section>
+
+<section id="gallery">
+    <h2>Travel Gallery</h2>
+
+    <input type="file" id="imageUpload" accept="image/*">
+    <div id="imageContainer"></div>
+</section>
+
+<section class="destination">
+    <h2>Popular Destinations</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://picsum.photos/300/200?1">
+            <h3>Paris</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?2">
+            <h3>Maldives</h3>
+        </div>
+
+        <div class="card">
+            <img src="https://picsum.photos/300/200?3">
+            <h3>Switzerland</h3>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <input type="email" placeholder="Your Email">
+    <button>Send</button>
+</section>
+
+<footer>
+    <p>© 2026 Travel Share Website</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
